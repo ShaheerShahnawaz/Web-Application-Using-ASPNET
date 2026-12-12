@@ -1,0 +1,26 @@
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+## Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+TestResults/
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+
+## User-specific files
+*.rsuser
+*.slnLaunch.user
+
+## Misc
+*.tmp
+*.log
