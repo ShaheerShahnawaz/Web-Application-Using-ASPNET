@@ -23,15 +23,6 @@ Saffron & Spoon is the Open-Ended Lab (OEL) project for the **Advanced Programmi
 | Database | SQL Server (LocalDB), ADO.NET |
 | IDE | Visual Studio |
 
-## Team
-
-- Farhan Ali
-- Shaheer Shahnawaz
-- Hassaan Ahmad
-- Zainab Bano
-
-**Instructor:** Tayyab Hussain
-
 ## Getting Started
 
 ### Prerequisites
